@@ -1,137 +1,110 @@
+<!-- Header banner -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:14213D,100:3D5A80&height=170&section=header&text=Alaka&fontSize=58&fontColor=E8EEF4&fontAlignY=42&desc=Data%20Analytics%20%E2%80%A2%20Automation%20%E2%80%A2%20Applied%20LLMs&descSize=17&descAlignY=68&descColor=A9BCD0" width="100%" alt="Alaka — Data Analytics, Automation, Applied LLMs"/>
+
 <div align="center">
 
-# Hi, I'm Alaka 👋
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6A67FE&center=true&vCenter=true&width=700&lines=Data+Analytics+%26+Automation+%7C+Python%2C+SQL%2C+Power+BI;Pursuing+a+Master's+in+Computer+Applications;Exploring+MCP+%2C+LLMs+%2C+and+workflow+automation;Turning+messy+data+into+something+usable" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=19&duration=3200&pause=1400&color=4A6FA5&center=true&vCenter=true&width=640&lines=Python+%E2%80%A2+SQL+%E2%80%A2+Power+BI;Master+of+Computer+Applications+candidate;Building+with+MCP%2C+LLMs+and+workflow+automation;Clean+data.+Clear+decisions." alt="Typing summary"/>
 
 </div>
 
 <br/>
 
-<p align="center">
-  Data analytics specialist in the making — I build with Python, automate the repetitive parts of the internet, and enjoy turning messy data into something usable.
-</p>
+### About
+
+I work at the intersection of **data analytics** and **automation**: collecting data at scale, shaping it into reliable datasets, and presenting it in ways that support clear decisions. I'm currently pursuing a Master of Computer Applications and building practical tools with large language models and the Model Context Protocol.
 
 <br/>
 
-## 🧰 Languages & Tools
+### Core stack
+
+<table>
+<tr>
+<td width="190"><b>Languages</b></td>
+<td>
+<img src="https://img.shields.io/badge/Python-14213D?style=flat-square&logo=python&logoColor=E8EEF4"/>
+<img src="https://img.shields.io/badge/SQL-14213D?style=flat-square&logo=mysql&logoColor=E8EEF4"/>
+<img src="https://img.shields.io/badge/HTML-14213D?style=flat-square&logo=html5&logoColor=E8EEF4"/>
+<img src="https://img.shields.io/badge/CSS-14213D?style=flat-square&logo=css3&logoColor=E8EEF4"/>
+</td>
+</tr>
+<tr>
+<td><b>Analytics</b></td>
+<td>
+<img src="https://img.shields.io/badge/Power_BI-14213D?style=flat-square&logo=powerbi&logoColor=E8EEF4"/>
+<img src="https://img.shields.io/badge/Pandas-14213D?style=flat-square&logo=pandas&logoColor=E8EEF4"/>
+<img src="https://img.shields.io/badge/NumPy-14213D?style=flat-square&logo=numpy&logoColor=E8EEF4"/>
+</td>
+</tr>
+<tr>
+<td><b>Scraping & automation</b></td>
+<td>
+<img src="https://img.shields.io/badge/Selenium-14213D?style=flat-square&logo=selenium&logoColor=E8EEF4"/>
+<img src="https://img.shields.io/badge/Playwright-14213D?style=flat-square&logo=playwright&logoColor=E8EEF4"/>
+<img src="https://img.shields.io/badge/Scrapy-14213D?style=flat-square&logo=scrapy&logoColor=E8EEF4"/>
+<img src="https://img.shields.io/badge/BeautifulSoup-14213D?style=flat-square&logo=python&logoColor=E8EEF4"/>
+<img src="https://img.shields.io/badge/undetected--chromedriver-14213D?style=flat-square&logo=googlechrome&logoColor=E8EEF4"/>
+</td>
+</tr>
+<tr>
+<td><b>LLMs & agents</b></td>
+<td>
+<img src="https://img.shields.io/badge/MCP-3D5A80?style=flat-square&logo=python&logoColor=E8EEF4"/>
+<img src="https://img.shields.io/badge/LangChain-3D5A80?style=flat-square&logo=langchain&logoColor=E8EEF4"/>
+<img src="https://img.shields.io/badge/OpenAI_API-3D5A80?style=flat-square&logo=openai&logoColor=E8EEF4"/>
+<img src="https://img.shields.io/badge/Ollama-3D5A80?style=flat-square&logo=ollama&logoColor=E8EEF4"/>
+<img src="https://img.shields.io/badge/Chainlit-3D5A80?style=flat-square&logo=python&logoColor=E8EEF4"/>
+</td>
+</tr>
+<tr>
+<td><b>Backend</b></td>
+<td>
+<img src="https://img.shields.io/badge/FastAPI-14213D?style=flat-square&logo=fastapi&logoColor=E8EEF4"/>
+<img src="https://img.shields.io/badge/Flask-14213D?style=flat-square&logo=flask&logoColor=E8EEF4"/>
+<img src="https://img.shields.io/badge/Streamlit-14213D?style=flat-square&logo=streamlit&logoColor=E8EEF4"/>
+<img src="https://img.shields.io/badge/asyncio-14213D?style=flat-square&logo=python&logoColor=E8EEF4"/>
+<img src="https://img.shields.io/badge/Uvicorn-14213D?style=flat-square&logo=gunicorn&logoColor=E8EEF4"/>
+<img src="https://img.shields.io/badge/Requests-14213D?style=flat-square&logo=python&logoColor=E8EEF4"/>
+</td>
+</tr>
+<tr>
+<td><b>Version control</b></td>
+<td>
+<img src="https://img.shields.io/badge/Git-14213D?style=flat-square&logo=git&logoColor=E8EEF4"/>
+<img src="https://img.shields.io/badge/GitHub-14213D?style=flat-square&logo=github&logoColor=E8EEF4"/>
+</td>
+</tr>
+<tr>
+<td><b>Currently learning</b></td>
+<td>
+<img src="https://img.shields.io/badge/C++-6C7A89?style=flat-square&logo=cplusplus&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/Unity-6C7A89?style=flat-square&logo=unity&logoColor=FFFFFF"/>
+</td>
+</tr>
+</table>
+
+<br/>
+
+### Activity
 
 <div align="center">
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=py,mysql,html,css&theme=dark" />
-
-<br/><br/>
-
-**Data & Analytics**
-
-<img src="https://img.shields.io/badge/-Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/-NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-
-<br/><br/>
-
-**Web Scraping & Automation**
-
-<img src="https://img.shields.io/badge/-Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
-<img src="https://img.shields.io/badge/-BeautifulSoup-3C873A?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/-Scrapy-222?style=for-the-badge&logo=python&logoColor=green"/>
-<img src="https://img.shields.io/badge/-Playwright-45ba63?style=for-the-badge&logo=microsoft&logoColor=white"/>
-<img src="https://img.shields.io/badge/-undetected_chromedriver-0e1117?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-
-<br/><br/>
-
-**LLMs, Agents & MCP**
-
-<img src="https://img.shields.io/badge/-MCP-4B8BBE?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/-LangChain-EF3336?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/-OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/-Chainlit-6A67FE?style=for-the-badge&logo=lightning&logoColor=white"/>
-<img src="https://img.shields.io/badge/-Ollama-3E3E3E?style=for-the-badge&logo=linux&logoColor=white"/>
-
-<br/><br/>
-
-**Backend & Libraries**
-
-<img src="https://skillicons.dev/icons?i=fastapi,flask&theme=dark" />
-<img src="https://img.shields.io/badge/-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/-Asyncio-00599C?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/-Uvicorn-303030?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/-Requests-214A72?style=for-the-badge&logo=python&logoColor=white"/>
-
-<br/><br/>
-
-**Version Control**
-
-<img src="https://skillicons.dev/icons?i=git,github&theme=dark" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=alaka-cell&show_icons=true&hide_border=true&bg_color=00000000&title_color=4A6FA5&icon_color=4A6FA5&text_color=8A99AB&hide_rank=false&ring_color=4A6FA5" alt="GitHub stats"/>
+<img height="165" src="https://streak-stats.demolab.com/?user=alaka-cell&hide_border=true&background=00000000&ring=4A6FA5&fire=4A6FA5&currStreakNum=8A99AB&sideNums=8A99AB&currStreakLabel=4A6FA5&sideLabels=8A99AB&dates=6C7A89&stroke=3D5A80" alt="GitHub streak"/>
 
 </div>
 
 <br/>
 
-## 📚 Currently Learning
+### Open to
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=unity,cpp&theme=dark" />
-</div>
+Roles in **data analytics** and **QA / test automation**, where Python, SQL and automation help teams work with data and software more reliably.
 
 <br/>
 
-## 📊 GitHub Stats
+### Contact
 
-<div align="center">
+<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-14213D?style=flat-square&logo=gmail&logoColor=E8EEF4"/></a>
+<a href="https://linkedin.com/in/your-linkedin"><img src="https://img.shields.io/badge/LinkedIn-14213D?style=flat-square&logo=linkedin&logoColor=E8EEF4"/></a>
+<img src="https://komarev.com/ghpvc/?username=alaka-cell&style=flat-square&color=3D5A80&label=Profile+views" alt="Profile views"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=alaka-cell&theme=radical&hide_border=true"/>
-
-</div>
-
-<br/>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg" alt="snake animation"/>
-</div>
-
-<br/>
-
-## 🎲 Fun Facts
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=6A67FE&center=true&vCenter=true&width=600&lines=%F0%9F%90%8D+I+once+scraped+a+website+so+hard+it+rate-limited+me;%E2%98%95+90%25+coffee%2C+10%25+code%2C+100%25+debugging;%F0%9F%A4%96+I+talk+to+LLMs+more+than+people+some+days;%F0%9F%93%8A+Turning+messy+spreadsheets+into+dashboards+since+forever" alt="Fun facts typing SVG"/>
-
-</div>
-
-<br/>
-
-## 🎯 What I'm Looking For
-
-<p align="center">
-I'm actively exploring <b>data analytics</b> and <b>QA/testing</b> roles, where I can apply my background in Python, SQL, and automation to help teams work with data — and software — more reliably.
-</p>
-
-<br/>
-
-## 💬 Let's Talk
-
-<p align="center">
-  Happy to talk about a project, a data problem, or a promising new automation tool.
-</p>
-
-<div align="center">
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/your-linkedin"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=alaka-cell&style=for-the-badge&color=6A67FE" alt="profile views"/>
-</div>
-
-<!---
-alaka-cell/alaka-cell is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3D5A80,100:14213D&height=6&section=footer" width="100%"/>
